@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal website of Diana Teng, online wholesale business owner and former yoga studio operator based between Penang and Singapore.">
+  <meta name="theme-color" content="#9d1028">
+  <title>DianaTeng199211 | Personal Website</title>
+
+  <style>
+    :root {
+      --wine: #721326;
+      --red: #a91835;
+      --rose: #d65069;
+      --blush: #fff3f4;
+      --cream: #fffaf8;
+      --white: #ffffff;
+      --ink: #26191c;
+      --muted: #725c62;
+      --line: rgba(169, 24, 53, 0.16);
+      --shadow: 0 24px 70px rgba(114, 19, 38, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 88% 5%, rgba(214, 80, 105, 0.16), transparent 28rem),
+        linear-gradient(180deg, var(--cream), var(--blush));
+      line-height: 1.7;
+    }
+
+    img {
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, calc(100% - 38px));
+      margin-inline: auto;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 250, 248, 0.9);
+      backdrop-filter: blur(15px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--wine);
+      font-size: 1.3rem;
+      font-weight: 700;
+      letter-spacing: .02em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+      font-size: .92rem;
+      font-weight: 700;
+    }
+
+    .nav-links a {
+      transition: color .2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--red);
+    }
+
+    .hero {
+      min-height: calc(100vh - 72px);
+      display: grid;
+      grid-template-columns: 1.06fr .94fr;
+      align-items: center;
+      gap: 76px;
+      padding: 74px 0 90px;
+    }
+
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--red);
+      font-size: .78rem;
+      font-weight: 800;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .kicker::before {
+      content: "";
+      width: 36px;
+      height: 2px;
+      background: var(--red);
+    }
+
+    h1, h2, h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.12;
+    }
+
+    h1 {
+      color: var(--wine);
+      font-size: clamp(3.6rem, 8.4vw, 7.2rem);
+      letter-spacing: -.055em;
+      margin-bottom: 20px;
+    }
+
+    .hero-role {
+      color: var(--red);
+      font-size: clamp(1.15rem, 2vw, 1.55rem);
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+
+    .hero-copy {
+      max-width: 610px;
+      color: var(--muted);
+      font-size: 1.06rem;
+      margin-bottom: 31px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
+    }
+
+    .button {
+      min-height: 50px;
+      padding: 0 23px;
+      border-radius: 999px;
+      border: 1px solid var(--red);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+
+    .button-primary {
+      color: var(--white);
+      background: var(--red);
+      box-shadow: 0 12px 30px rgba(169, 24, 53, .22);
+    }
+
+    .button-secondary {
+      color: var(--wine);
+      background: rgba(255,255,255,.4);
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 36px rgba(114, 19, 38, .17);
+    }
+
+    .portrait-wrap {
+      position: relative;
+      max-width: 455px;
+      justify-self: end;
+    }
+
+    .portrait-wrap::before {
+      content: "";
+      position: absolute;
+      inset: -18px 18px 18px -18px;
+      border: 2px solid var(--rose);
+      border-radius: 46px 14px 46px 14px;
+      z-index: -1;
+    }
+
+    .portrait {
+      display: block;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 46px 14px 46px 14px;
+      box-shadow: var(--shadow);
+    }
+
+    section {
+      padding: 100px 0;
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: 84px 1fr;
+      gap: 27px;
+      align-items: start;
+      margin-bottom: 44px;
+    }
+
+    .section-no {
+      padding-top: 9px;
+      color: var(--rose);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.08rem;
+      font-weight: 700;
+    }
+
+    h2 {
+      color: var(--wine);
+      font-size: clamp(2.45rem, 5vw, 4.3rem);
+      letter-spacing: -.035em;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      padding: 31px;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background: rgba(255, 255, 255, .78);
+      box-shadow: 0 14px 40px rgba(114, 19, 38, .07);
+    }
+
+    .label {
+      color: var(--red);
+      font-size: .75rem;
+      font-weight: 900;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      margin-bottom: 11px;
+    }
+
+    .card h3 {
+      color: var(--wine);
+      font-size: 1.62rem;
+      margin-bottom: 13px;
+    }
+
+    .card p {
+      color: var(--muted);
+    }
+
+    .dark-section {
+      color: var(--white);
+      background:
+        linear-gradient(135deg, rgba(114, 19, 38, .98), rgba(169, 24, 53, .94));
+    }
+
+    .dark-section h2,
+    .dark-section .card h3,
+    .dark-section .label {
+      color: var(--white);
+    }
+
+    .dark-section .section-no {
+      color: rgba(255,255,255,.6);
+    }
+
+    .dark-section .card {
+      background: rgba(255, 255, 255, .08);
+      border-color: rgba(255,255,255,.18);
+      box-shadow: none;
+    }
+
+    .dark-section .card p {
+      color: rgba(255,255,255,.76);
+    }
+
+    .about-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .contact-panel {
+      padding: clamp(38px, 7vw, 72px);
+      border-radius: 30px;
+      color: var(--white);
+      background:
+        radial-gradient(circle at 80% 0%, rgba(255,255,255,.17), transparent 18rem),
+        linear-gradient(135deg, var(--wine), var(--red));
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1.4fr .6fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .contact-panel h2 {
+      color: var(--white);
+      margin-bottom: 16px;
+    }
+
+    .contact-panel p {
+      max-width: 650px;
+      color: rgba(255,255,255,.8);
+    }
+
+    .contact-link {
+      text-align: right;
+      font-size: clamp(1.35rem, 3vw, 2rem);
+      font-weight: 900;
+    }
+
+    .contact-link small {
+      display: block;
+      margin-bottom: 8px;
+      opacity: .7;
+      font-size: .75rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    footer {
+      padding: 34px 0 48px;
+      color: var(--muted);
+      text-align: center;
+      font-size: .9rem;
+    }
+
+    @media (max-width: 820px) {
+      .nav {
+        min-height: 64px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .hero {
+        min-height: auto;
+        grid-template-columns: 1fr;
+        gap: 52px;
+        padding: 62px 0 84px;
+      }
+
+      .portrait-wrap {
+        justify-self: center;
+        max-width: 390px;
+      }
+
+      .section-head,
+      .cards,
+      .about-cards,
+      .contact-panel {
+        grid-template-columns: 1fr;
+      }
+
+      .section-head {
+        gap: 5px;
+      }
+
+      .contact-link {
+        text-align: left;
+      }
+
+      section {
+        padding: 78px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="topbar">
+    <nav class="container nav">
+      <a class="brand" href="#home">DianaTeng199211</a>
+      <ul class="nav-links">
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="container hero">
+      <div>
+        <div class="kicker">Penang • Singapore</div>
+        <h1>Hi, I’m<br>Diana</h1>
+        <p class="hero-role">Online Wholesale Business Owner</p>
+        <p class="hero-copy">
+          I manage an online wholesale store and have experience operating a yoga studio.
+          As a graduate of LASALLE College of the Arts, I enjoy combining creativity,
+          business and a balanced lifestyle.
+        </p>
+        <div class="actions">
+          <a class="button button-primary" href="#experience">View my experience</a>
+          <a class="button button-secondary" href="#contact">Contact me</a>
+        </div>
+      </div>
+
+      <div class="portrait-wrap">
+        <img class="portrait" src="diana-profile.jpg" alt="Diana Teng profile photo">
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-no">01</div>
+          <h2>Experience</h2>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <div class="label">Present</div>
+            <h3>Online Wholesale Store</h3>
+            <p>
+              Managing customer communication, orders, supplier coordination and
+              the daily operations of an online wholesale business.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="label">Entrepreneurial Experience</div>
+            <h3>Yoga Studio Operator</h3>
+            <p>
+              Experienced in operating a yoga studio and creating a welcoming,
+              organised and positive wellness environment.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="dark-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-no">02</div>
+          <h2>Education</h2>
+        </div>
+
+        <article class="card">
+          <div class="label">Graduate</div>
+          <h3>LASALLE College of the Arts</h3>
+          <p>
+            My arts education developed my visual awareness, creative thinking
+            and ability to turn ideas into practical projects.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-no">03</div>
+          <h2>About Me</h2>
+        </div>
+
+        <div class="about-cards">
+          <article class="card">
+            <div class="label">Business</div>
+            <h3>Independent</h3>
+            <p>I value practical decisions, steady growth and long-term relationships.</p>
+          </article>
+
+          <article class="card">
+            <div class="label">Creativity</div>
+            <h3>Design Mindset</h3>
+            <p>My creative background influences how I approach branding and business.</p>
+          </article>
+
+          <article class="card">
+            <div class="label">Lifestyle</div>
+            <h3>Wellness</h3>
+            <p>I believe that discipline, health and balance support meaningful success.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-panel">
+          <div>
+            <h2>Let’s Connect</h2>
+            <p>
+              For business conversations, collaboration or professional networking,
+              you may contact me directly through WhatsApp.
+            </p>
+          </div>
+
+          <a class="contact-link"
+             href="https://wa.me/6586010956"
+             target="_blank"
+             rel="noopener noreferrer">
+            <small>WhatsApp / Phone</small>
+            8601 0956
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="year"></span> DianaTeng199211. All rights reserved.</div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

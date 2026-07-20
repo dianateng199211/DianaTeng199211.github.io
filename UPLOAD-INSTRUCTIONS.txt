@@ -1,0 +1,24 @@
+DIANATENG199211 GITHUB PAGES WEBSITE
+
+UPLOAD THESE FILES TO THE ROOT OF YOUR GITHUB REPOSITORY:
+- index.html
+- diana-profile.jpg
+- .nojekyll
+
+GitHub username:
+DianaTeng199211
+
+Repository name:
+DianaTeng199211.github.io
+
+Website address:
+https://dianateng199211.github.io/
+
+GitHub Pages settings:
+Settings > Pages
+Source: Deploy from a branch
+Branch: main
+Folder: /(root)
+
+The WhatsApp link uses Singapore country code +65.
+Your phone number will be publicly visible after publishing.
